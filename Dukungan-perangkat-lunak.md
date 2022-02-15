@@ -1,15 +1,4 @@
-## ABPindo menggunakan sintak: 
-
-[Adblock Plus](https://help.eyeo.com/en/adblockplus/how-to-write-filters)
-
-[Domain, Hosts, Adblocker-syntax domains](https://kb.adguard.com/en/general/dns-filtering-syntax)
-
-[Dnsmasq](https://github.com/imp/dnsmasq/blob/master/dnsmasq.conf.example)
-
-[RPZ](https://www.isc.org/docs/BIND_RPZ.pdf) 
-
-## Dan ABPindo kompatibel dengan:
-
+# ABPindo kompatibel dengan:
 Pengaya/ekstensi browser (mis. [Adblock Plus](https://adblockplus.org), [uBlock Origin](https://github.com/gorhill/uBlock#installation), [AdGuard](https://adguard.com/en/adguard-browser-extension/overview.html))
 
 Software pemblokir iklan berbasis DNS maupun Jaringan (mis. [AdGuard](https://adguard.com/id/welcome.html), [personalDNSfilter](https://zenz-solutions.de/personaldnsfilter/), [AdAway](https://adaway.org))
