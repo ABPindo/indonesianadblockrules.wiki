@@ -5,7 +5,7 @@
 | abpindo_general_hide.txt | Filter penyembunyi umum, gunakan dengan bijak agar menyembunyikan iklan saja|##.ikan |
 | abpindo_specific_block.txt | Filter spesifik iklan, sampai tuntas ektensi file yang diblokir | domainikan.id/ikan.jpg|
 | abpindo_specific_hide.txt | Filter penyembunyi spesifik dengan domain dan class | domainikan##.ikan |
-| abpindo_specific_ublock.txt | Filter sintak khusus pengguna [uBlock0](https://github.com/uBlockOrigin/uAssets) | domainikan##+js(defuser.js) |
+| abpindo_specific_ublock.txt | Filter sintak khusus pengguna [uBlock Origin](https://github.com/https://github.com/gorhill/uBlock/wiki/Static-filter-syntax) | domainikan##+js(defuser.js) |
 | abpindo_thirdparty.txt | Filter domain penyedia iklan, tidak mesti domain khusus iklan saja | domaingambar.id^$thirdparty |
 | abpindo_whitelist.txt | Memperbaiki kesalahan filter agar fitur situs bisa digunakan secara normal | @@ikanlele.jpg |
 | abpindo_annoyance_general_block.txt | Filter blokir umum untuk situs judi | - |
