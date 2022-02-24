@@ -32,4 +32,4 @@ Adblock Plus for Samsung Internet
 - Buka Adblock Plus for Samsung Internet
 - hapus centang *Allow some non-intrusive advertising* atau *Allow Acceptable Ads*
 
-
+Sumber:https://adblockplus.org/acceptable-ads
