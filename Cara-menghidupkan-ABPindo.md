@@ -1,13 +1,13 @@
 **Cara ini diperuntukkan untuk software/pengaya pemblokir iklan yang menggunakan ABPindo sebagai filter default regional indonesia/malaysia**
 
-[uBlock Origin](https://ublockorigin.com)/[Adnauseam](https://adnauseam.io)
-- buka *dashboard*
-- klik *Regions, languages*
-- cari *IDN, MYS: ABPindo* kemudian aktifkan
-- klik *Apply changes*
+- Untuk [uBlock Origin](https://ublockorigin.com)/[AdNauseam](https://adnauseam.io)
+1. Buka *dashboard*
+2. Klik *Regions, languages*
+3. Cari *IDN, MYS: ABPindo* kemudian aktifkan
+4. Klik *Apply changes*
 
-[AdGuard](https://adguard.com)
-- buka pengaturan
-- klik *Filters*/*Penyaring*
-- klik *language-specific*/*bahasa-tertentu*
-- cari ABPindo kemudian aktifkan
+- Untuk [AdGuard](https://adguard.com)
+1. Buka pengaturan
+2. Klik *Filters*/*Penyaring*
+3. Klik *language-specific*/*bahasa-tertentu*
+4. Cari ABPindo kemudian aktifkan
