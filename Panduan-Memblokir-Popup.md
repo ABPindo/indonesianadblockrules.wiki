@@ -9,7 +9,7 @@ Meskipun filter ABPindo pada uBlock Origin sudah efektif, beberapa popup agresif
 Cara termudah dan paling umum adalah memasang ekstensi yang khusus dibuat untuk memblokir popup.
 
 **Rekomendasi:**  
-**Popup Blocker (Strict)**
+**[Popup Blocker (Strict)](https://github.com/schomery/popup-blocker)**
 
 - **Deskripsi:**  
   Sangat ringan, fokus, dan efektif memblokir berbagai jenis jendela munculan (popup). Ekstensi ini cocok untuk semua pengguna dan tidak membutuhkan konfigurasi rumit.
@@ -24,10 +24,11 @@ Cara termudah dan paling umum adalah memasang ekstensi yang khusus dibuat untuk 
 
 Metode ini lebih kuat, fleksibel, dan memerlukan dua langkah pemasangan. Cocok bagi pengguna yang ingin kontrol lebih atau mengatasi popup yang sangat agresif.
 
-### Langkah 1: Pasang Pengelola Script Tampermonkey
+### Langkah 1: Pasang Pengelola Script seperti 
 
-- [Tampermonkey untuk Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)
-- [Tampermonkey untuk Google Chrome](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
+- [Violentmonkey](https://violentmonkey.github.io/)
+- [Tampermonkey ](https://www.tampermonkey.net/)
+- atau yang lain misalnya Greasemonkey, FireMonkey, USI, Powerlet
 
 ### Langkah 2: Pasang Script Anti-Popup
 
@@ -43,4 +44,4 @@ Namun, jika Anda adalah pengguna mahir yang menginginkan kontrol lebih atau jika
 
 ---
 
-_Sumber referensi dan diskusi lebih lanjut tersedia di [Forum ABPindo](https://github.com/ABPindo/indonesianadblockrules/discussions)._
+_Sumber referensi dan diskusi lebih lanjut tersedia di [#948](https://github.com/ABPindo/indonesianadblockrules/issues/948)._
